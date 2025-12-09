@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+
+<script src="../../ulib/ujquery.js"></script>
+
+<form>
+    Username: <input type="text" id="tbx"><br><br>
+    Password: <input type="password" id="pwd"><br><br>
+    <input type="submit" value="SignIn">
+    <span id="spn"></span>
+</form>
+
+<script>
+
+    $('form').submit(function () {
+        if (!isValidFor()) {
+            event.preventDefault();
+        }
+    });
+
+    function isValidForm() {
+        var $uname = $('#tbx').val();
+        var $pwd = $('#pwd').val();
+        if ($uname.trim().length == 0) {
+            $('#spn').text("username is required...!");
+            $('#spn').css("color", "red");
+            return false;
+        }
+        else {
+            $('#spn').text("Form submitted..!");
+            $('#spn').css("color", "green")
+            return false;
+        }
+    }
+
+</script>

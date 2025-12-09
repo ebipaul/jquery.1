@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+
+<script src="../../ulib/ujquery.js"></script>
+
+<script>
+
+    $(function(){
+        $("div").on({
+            mouseemter: function() {
+                $(this).css('background-color', 'red')
+            },
+            mousemove: function(){
+
+            },
+            click: function(){
+                $(this).css('background-color', 'blue');
+            },
+            dblclick: function() {
+                $(this).css('background-color', 'yellow');
+            },
+            mouseleave: function(){
+                $(this).css('background-color', '');
+            }
+        })
+    });
+</script>
+
+<div style="width: 250px; height: 250; border-style: solid;"></div>

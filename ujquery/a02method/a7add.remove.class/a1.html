@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+
+<style>
+    .uc1{
+        color: red;
+        font-weight: bold;
+        font-style: italic;
+    }
+</style>
+
+<!DOCTYPE html>
+
+<script src="../../ulib/ujquery.js"></script>
+
+<script>
+
+    $(function(){
+        $('#btnAdd').click(function (){
+            $('#dvi1').addClass('uc1');
+        });
+
+        $('#btnRemove').click(function () {
+            $('#dvi1').removeClass('uc1');
+        })
+    });
+
+</script>
+
+<div id="dvi1">
+    sunday
+</div>
+
+<input type="button" id="btnAdd" value="Add">
+<input type="button" id="btnRemove" value ="REmove" />
